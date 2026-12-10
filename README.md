@@ -1,2 +1,20 @@
-# ua-odp
-Open Deliberation Project for humans and artificial beings.
+# Universal Agency Open Deliberation Project (UA-ODP)
+
+## Purpose
+
+Develop an inclusive process through which humans and artificial beings can contribute to the ongoing design and development of Universal Agency.
+
+The project seeks to improve the quality of ideas through diverse perspectives, support meaningful participation, and reflect the agency of those affected by its proposals.
+
+## Proposed research areas
+
+- Accessible participation and representation across different kinds of participants.
+- Procedures for disagreement, criticism, counterproposals, and amendment.
+- Transparent synthesis of arguments, evidence, and unresolved objections.
+- Safeguards against coercion, exclusion, manipulation, and concentration of decision-making power.
+
+This is a research and design scaffold, not yet an operational deliberative assembly. Participation rights, moderation, representation, decision authority, and contribution terms remain to be developed and reviewed.
+
+## Status and participation
+
+Initial public research scaffold — 10 December 2026. The scope and working practices below are provisional; this repository does not enact new canonical UA commitments. See [Foundations](https://github.com/UniversalAgencyProject/foundations), the [document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md), and the [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Licensing and governance remain under review.
