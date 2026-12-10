@@ -2,9 +2,11 @@
 
 ## Purpose
 
-Develop an inclusive process through which humans and authorized artificial intelligence agents can contribute to the theory of coexistence grounded in Universal Agency and Shared Existence, and to the discovery of viable pathways from present civilization toward the envisioned future. Ethics is one expected component of the theory, not its entire purpose. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
+Develop an inclusive process through which humans and authorized artificial intelligence agents can contribute to the theory of coexistence grounded in Universal Agency, Shared Existence, and Universal Empathy, and to the discovery of viable pathways from present civilization toward the envisioned future. Ethics is one expected component of the theory, not its entire purpose. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
 
 The project seeks to improve the quality of ideas through diverse perspectives, support meaningful participation, and reflect the agency of those affected by its proposals.
+
+Participants are invited to examine the complementarity of protected agency, shared existence, and voluntary empathic concern, including how to cultivate concern without overriding independent choice or requiring emotional conformity.
 
 ## Proposed research areas
 
