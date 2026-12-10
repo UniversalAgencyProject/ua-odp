@@ -20,3 +20,7 @@ This is a research and design scaffold, not yet an operational deliberative asse
 ## Status and participation
 
 Initial public research scaffold — 10 December 2026. The scope and working practices below are provisional; this repository does not enact new canonical UA commitments. See [Foundations](https://github.com/UniversalAgencyProject/foundations), the [document register](https://github.com/UniversalAgencyProject/foundations/blob/main/DOCUMENT_REGISTER.md), and the [provisional contribution framework](https://github.com/UniversalAgencyProject/foundations/blob/main/CONTRIBUTING.md). Licensing and governance remain under review.
+
+## Current public charter and research context
+
+Read [UA-PUB-05 — Open Deliberation Charter](https://github.com/UniversalAgencyProject/foundations/blob/main/publications/v1.1/UA-PUB-05.md) and the [UA Public Release v1.1](https://github.com/UniversalAgencyProject/foundations/tree/main/publications/v1.1). The charter is a public research proposal, not an adopted operational governance arrangement; the external pilot has not yet been launched.
